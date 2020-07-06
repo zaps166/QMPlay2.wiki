@@ -7,8 +7,9 @@
     - set CMake in "Tools/Options/Kits/CMake"
     - set Ninja in "Tools/Options/Kits/Kits":
         - CMake generator to Ninja
-        - be sure Ninja is available in system PATH, if it is not available globally:
-            - set `CMAKE_MAKE_PROGRAM` to full path with `ninja.exe` in "CMake Configuration"
+        - If `ninja.exe` is not available globally in your system:
+            - on "CMake Configuration" press "Change"
+            - append `CMAKE_MAKE_PROGRAM=C:/Qt/Tools/Ninja/ninja.exe` and press "OK"
 4. Download `QMPlay2-Win64-deps.7z` from QMPlay2 Release page and unpack it e.g. to `C:\`.
 5. Open `CMakeLists.txt` from QMPlay2 sources in QtCreator.
 6. Go to "Projects/Build" and set (and press "Apply Configuration Changes"):
