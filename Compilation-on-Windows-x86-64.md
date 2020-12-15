@@ -17,12 +17,12 @@
     - `CUSTOM_LINK_DIR` to `C:\QMPlay2-Win64-deps\lib`
 7. Select unchecked `USE_` features you want to build (`USE_AUDIOCD`, `USE_CHIPTUNE_GME`, `USE_TAGLIB`, `USE_CHIPTUNE_SID`), but don't select non-Windows features like `USE_ALSA` (and press "Apply Configuration Changes").
 8. Set (and press "Apply Configuration Changes"):
-    - `CUSTOM_AUDIOCD_LIBRARIES` to `winmm;z;regex;ws2_32`
-    - `CUSTOM_CHIPTUNE_LIBRARIES` to `z`
-    - `CUSTOM_GUI_LIBRARIES` to `z`
-    - `CUSTOM_LIBQMPLAY2_LIBRARIES` to `freetype;fribidi;bz2`
+    - `CUSTOM_AUDIOCD_LIBRARIES` to `winmm;gnurx;ws2_32`
+    - don't set `CUSTOM_CHIPTUNE_LIBRARIES`
+    - don't set `CUSTOM_GUI_LIBRARIES`
+    - don't set `CUSTOM_LIBQMPLAY2_LIBRARIES`
     - `CUSTOM_PORTAUDIO_LIBRARIES` to `winmm`
-    - `TAGLIB_STATIC_LINK` to `ON`
+    - `TAGLIB_STATIC_LINK` to `OFF`
 9. Build the project.
 10. *(Optional step if not configured automatically)* Go to "Projects/Run" and append to environment `PATH`: `C:\QMPlay2-Win64-deps\bin;%QTDIR%\bin;`
     - also append `src\qmplay2` path from the build directory (Release **or** Debug).
