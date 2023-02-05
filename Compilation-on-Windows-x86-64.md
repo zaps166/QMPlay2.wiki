@@ -19,6 +19,7 @@
 -DCUSTOM_LINK_DIR=C:\QMPlay2-Win64-deps\lib
 -DUSE_AUDIOCD=ON
 -DUSE_CHIPTUNE_SID=ON
+-DUSE_RUBBERBAND=ON
 ```
 7. Run "Build/Clear CMake Configuration".
 8. Run "Build/Run CMake".
